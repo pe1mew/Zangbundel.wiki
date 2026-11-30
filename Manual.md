@@ -6,7 +6,7 @@ Zangbundel is a songbook for the campfire. One phone is the **campfire leader**:
 
 The app itself contains no lyrics. Songs come from **libraries** that the leader adds; each library has its own licence. To sing along you need no library: the leader sends every song.
 
-The app shows its screens in Dutch, English or German, following the phone's language unless you choose one under **Settings → Language**. This manual names the English labels; the [Dutch manual](Handleiding) has the Dutch ones. It belongs to version 0.5.2.
+The app shows its screens in Dutch, English or German, following the phone's language unless you choose one under **Settings → Language**. This manual names the English labels; the [Dutch manual](Handleiding) has the Dutch ones. It belongs to version 0.5.3.
 
 ---
 
@@ -101,6 +101,8 @@ A song of the setlist that is not in your libraries is listed as *not found*; it
 
 Switch **battery saver off** and bring a **power bank**: a campfire lasts hours, and battery saver can stop the broadcast. The start screen reminds you.
 
+**Your phone's Bluetooth name.** Every phone gives its own Bluetooth name (for example *Galaxy S9*) to a phone it is connected to over Bluetooth. The phone does that itself, in any app that makes such a connection; Zangbundel does not read or use the name. During a campfire the singers' phones connect to the leader's, so that name can be read nearby. Is your own name in it and would you rather not show it? Change it in your phone's settings, under Bluetooth.
+
 ### Starting
 
 1. On the home screen tap **Lead a campfire**. The app first listens for 5 seconds for a campfire nearby. If there is one, the app says *A campfire is already running*: sing along there, or move out of range.
@@ -108,7 +110,7 @@ Switch **battery saver off** and bring a **power bank**: a campfire lasts hours,
    - **Name of the campfire** (proposed: *Campfire* with the date);
    - **Who may join**:
      - **Everyone nearby**: singers tap the campfire in their list;
-     - **With a join code**: four digits you say aloud;
+     - **With a join code**: four digits you say aloud. That keeps chance visitors out; someone who keeps trying long enough can guess four digits;
      - **Only with the QR code**: singers scan the QR code on your screen, so nobody else gets in. Recommended for young groups;
    - a **setlist**, or **No setlist**.
 3. Tap **Start**. The first time, the app explains that a notification shows while the campfire runs, and Android asks whether that is allowed. Refusing is fine: the campfire works exactly the same.

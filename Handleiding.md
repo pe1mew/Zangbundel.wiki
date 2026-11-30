@@ -6,7 +6,7 @@ Zangbundel is een zangbundel voor bij het kampvuur. Eén telefoon is de **kampvu
 
 De app bevat zelf geen liedteksten. Liederen komen uit **bibliotheken** die de leider toevoegt; elke bibliotheek heeft een eigen licentie. Om mee te zingen heb je geen bibliotheek nodig: de leider stuurt elk lied.
 
-De app toont zijn schermen in het Nederlands, Engels of Duits. Deze handleiding hoort bij versie 0.5.2.
+De app toont zijn schermen in het Nederlands, Engels of Duits. Deze handleiding hoort bij versie 0.5.3.
 
 ---
 
@@ -101,6 +101,8 @@ Staat een lied van de setlist niet in je bibliotheken, dan staat het als *niet g
 
 Zet de **batterijbespaarstand uit** en neem een **powerbank** mee: een kampvuur duurt uren, en de bespaarstand kan het uitzenden stoppen. Het startscherm herinnert je daaraan.
 
+**De Bluetooth-naam van je telefoon.** Elke telefoon geeft zijn eigen Bluetooth-naam (bijvoorbeeld *Galaxy S9*) aan een telefoon waarmee hij via Bluetooth verbonden is. Dat doet de telefoon zelf, bij elke app die zo'n verbinding maakt; Zangbundel leest en gebruikt die naam niet. Tijdens een kampvuur verbinden de telefoons van zangers met die van de leider, dus die naam is in de buurt te lezen. Staat je eigen naam erin en wil je dat niet? Verander hem dan in de instellingen van je telefoon, bij Bluetooth.
+
 ### Starten
 
 1. Tik op het startscherm op **Kampvuur leiden**. De app luistert eerst 5 seconden (*Even luisteren…*) of er al een kampvuur in de buurt is. Is dat zo, dan zegt de app *Er brandt al een kampvuur*: zing daar mee, of ga buiten bereik.
@@ -108,7 +110,7 @@ Zet de **batterijbespaarstand uit** en neem een **powerbank** mee: een kampvuur 
    - **Naam van het kampvuur** (voorgesteld: *Kampvuur* met de datum);
    - **Wie mag meedoen**:
      - **Iedereen in de buurt**: zangers tikken op het kampvuur in hun lijst;
-     - **Met een deelnamecode**: vier cijfers die je hardop zegt;
+     - **Met een deelnamecode**: vier cijfers die je hardop zegt. Dat houdt toevallige voorbijgangers buiten; wie lang genoeg blijft proberen kan vier cijfers raden;
      - **Alleen via de QR-code**: zangers scannen de QR-code van je scherm; zo komt niemand anders binnen. Aan te raden voor jonge groepen;
    - **Setlist**, of **Geen setlist**.
 3. Tik op **Starten**. De eerste keer legt de app uit dat er een melding komt zolang het kampvuur loopt, en vraagt Android of dat mag. Weigeren mag: het kampvuur werkt dan precies hetzelfde.
